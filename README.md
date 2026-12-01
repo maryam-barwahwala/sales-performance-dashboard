@@ -59,4 +59,4 @@ All visuals are cross-filtered, so selecting a state, category, or payment mode 
 ## Author
  
 **Maryam Barwahwala**
-[[LinkedIn link]](https://www.linkedin.com/in/maryam-barwahwala-786768168/) | [[Email]](Maryambarwahwala@gmail.com)
+[LinkedIn link](https://www.linkedin.com/in/maryam-barwahwala-786768168/) | [Email](mailto:maryambarwahwala@gmail.com)
